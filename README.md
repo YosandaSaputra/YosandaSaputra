@@ -11,6 +11,7 @@ My work sits between field forestry (stand inventory, soil & water conservation,
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**SRAWUNG BUMI**](https://github.com/YosandaSaputra/srawung-bumi) · [Live](https://srawung-bumi.vercel.app) | WebGIS · Geohazard Preparedness | Next.js + MapLibre GL JS + Turf.js + MAGMA Indonesia API & PVMBG WMS + OSM. **Top 50 Applications**, MAGMA Indonesia API Hack 2026 (PVMBG, KESDM). |
+| [**Personal Portfolio**](https://github.com/YosandaSaputra/yosanda-portfolio) | Web · Multidisciplinary Showcase | Bilingual (EN/ID) portfolio web app showcasing forestry fieldwork, GIS case studies, and visual/UI craft (React, TypeScript, Vite, Tailwind CSS). |
 | **GeoRGB MBG Pipeline** | 3D Spatial Visualization | Interactive 3D spatial workflow for mining exploration transparency. **7th Place Nationally**, ANTAM Hackathon 2026. |
 | **Ranu Kumbolo IAS Mapping** | Field GIS · Conservation | Invasive Alien Species (IAS) spatial distribution mapping & visitor infographics during internship at **BB TNBTS**. |
 | **Bimorejo Coastal & NDVI Mapping** | Remote Sensing · Community | Coastal vulnerability, shoreline change, and vegetation density (NDVI) mapping for village planning (KKN-PPM UGM). |
